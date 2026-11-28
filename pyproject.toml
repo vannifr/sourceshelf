@@ -13,7 +13,7 @@ dependencies = ["pyyaml>=6,<7"]
 
 [project.optional-dependencies]
 audio = ["faster-whisper>=1,<2"]
-dev = ["ruff==0.16.*", "pytest==8.*", "pytest-cov==7.*"]
+dev = ["ruff==0.16.*", "pytest>=8,<10", "pytest-cov==7.*"]
 
 [project.scripts]
 sourceshelf = "sourceshelf.cli:main"
