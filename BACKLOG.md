@@ -1,23 +1,23 @@
 # Backlog — sourceshelf (backlog-system)
 
-Open werk volgens de conventie van backlog-system.
+Open work following the backlog-system convention.
 
-## Nu
+## Now
 
-Geen.
+None.
 
-## Volgende
+## Next
 
-Geen.
+None.
 
-## Geblokkeerd
+## Blocked
 
-Geen.
+None.
 
-## Gepland
+## Planned
 
-Geen.
+None.
 
 ## Later
 
-Geen.
+None.
