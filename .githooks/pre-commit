@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+
+git diff --cached --check
+
+is_secret() {
+    name="$(basename "$1" | tr 'A-Z' 'a-z')"
+    case "$name" in
+        *.pub|.env.example) return 1 ;;
+        .env|.env.*|*.pem|*.key|*.p12|*.pfx|id_rsa*|id_ed25519*|id_ecdsa*|credentials*.json) return 0 ;;
+    esac
+    return 1
+}
+
+status=0
+for file in $(git diff --cached --name-only --diff-filter=ACMR); do
+    if is_secret "$file"; then
+        echo "refused: staged file looks like a secret: $file" >&2
+        status=1
+    fi
+done
+exit "$status"
