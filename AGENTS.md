@@ -13,3 +13,4 @@ Local library for sources: fetch, store with a metadata card ("fiche"), optional
 - deploy: none (installed with `pip install .`)
 - sensitivity: public; no secrets, no private sources in examples
 - check: `sh scripts/verify.sh`
+- kind: code
