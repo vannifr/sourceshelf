@@ -8,7 +8,9 @@ updates:
       - dependency-name: ruff
       - dependency-name: pytest
       - dependency-name: pytest-cov
+    open-pull-requests-limit: 0
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
